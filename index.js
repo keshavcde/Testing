@@ -5,6 +5,11 @@ app.post("/login",function(req,res){
         msg:"you are login"
     })
 })
+app.get("/",function(req,res){
+res.send("hello babe")
+})
+
+
 app.listen(3000,()=>{
     console.log("the port is starting");
 })
