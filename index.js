@@ -1,6 +1,6 @@
 const express=require("express");
 const app=express();
-app.post("/login",function(req,res){
+app.get("/login",function(req,res){
     res.json({
         msg:"you are login"
     })
