@@ -8,6 +8,11 @@ app.get("/login",function(req,res){
 app.get("/",function(req,res){
 res.send("hello babe")
 })
+app.get("/send",function(req,res){
+    res.json({
+        msg:"hi i am keshav"
+    })
+})
 
 
 app.listen(3000,()=>{
